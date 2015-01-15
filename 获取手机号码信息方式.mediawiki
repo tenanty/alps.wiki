@@ -1,0 +1,7 @@
+在代码中增加如下内容讲获取到android手机sim卡上的电话号码
+ //创建电话管理
+ TelephonyManager tm = (TelephonyManager)activity.getSystemService(Context.TELEPHONY_SERVICE);
+ //获取手机号码
+ String phoneId = tm.getLine1Number();
+ //在manifest file中添加
+ <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
